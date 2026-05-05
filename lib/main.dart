@@ -35,7 +35,7 @@ class MyApp extends StatelessWidget {
             elevation: 0,
             centerTitle: true,
           ),
-          cardTheme: const CardTheme(
+          cardTheme: const CardThemeData(
             elevation: 2,
           ),
         ),
